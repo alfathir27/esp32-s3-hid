@@ -1,0 +1,13 @@
+# build outputs
+test/test_firmware
+test_firmware
+test_jitter
+tj
+*.o
+*.elf
+*.bin
+
+# arduino
+build/
+.arduino15/
+*.ino.bak
