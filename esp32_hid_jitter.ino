@@ -1,11 +1,11 @@
-// esp32_hid_jitter.ino — ESP32-S3 USB HID mouse+keyboard jitter.
+// esp32_hid_jitter.ino — ESP32-S3 USB HID mouse+keyboard activity generator.
 //
 // Why an ESP32 and not software injection:
 //   The board enumerates as a REAL USB HID peripheral. The host OS sees a
 //   physical device on the USB bus: no driver, no kernel module, no
 //   /dev/uinput, no privileges, nothing to detect in software. It works
-//   identically on Linux, Windows and macOS, and it cannot be blocked by a
-//   userland anti-cheat that only looks at process-level injection.
+//   identically on Linux, Windows and macOS, and it needs no software
+//   installed on the machine under test.
 //
 // Hardware:
 //   * ESP32-S3 DevKitC-1 (or any S3 with native USB). Classic ESP32 has no
